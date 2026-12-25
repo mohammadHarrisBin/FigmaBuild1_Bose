@@ -4,7 +4,7 @@
 
 A React landing page built from a Figma community design. It recreates the Bose QuietComfort 35 II product page: dark hero with floating headphones, a colour picker that swaps the black and silver models, a "coming soon" state for the other colours and a buy block.
 
-Live: https://figmabuild1-bose.pages.dev/
+Live: https://mohammadharrisbin.github.io/FigmaBuild1_Bose/ (older copy: https://figmabuild1-bose.pages.dev/)
 
 ## Screenshots
 
