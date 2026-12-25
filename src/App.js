@@ -10,6 +10,7 @@ function App() {
     color: '#666666',
     colorText:'silver'
   })
+  const [orderNote, setOrderNote] = useState('')
   
   return (
     <ColorSelected.Provider value={{colors_selected, setColors_selected}}>
@@ -32,8 +33,19 @@ function App() {
             {/* price section and button */}
             <div className='price-container'>
               <p>$229</p>
-              <button>BUY NOW</button>
+              <button
+                onClick={() =>
+                  setOrderNote(
+                    colors_selected.colorText === 'silver'
+                      ? 'QuietComfort 35 II in silver added to your bag. This is a design demo, so checkout is not connected.'
+                      : `The ${colors_selected.colorText} colour is coming soon. Silver is available now.`
+                  )
+                }
+              >
+                BUY NOW
+              </button>
             </div>
+            {orderNote && <p role="status" style={{ marginTop: 14, fontSize: 13, lineHeight: 1.55, maxWidth: 300, opacity: 0.85 }}>{orderNote}</p>}
           
           </div>
 
